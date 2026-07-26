@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying paper."
+title: "Reward Corruption in a Fictional Literary Multi-Agent System: Simulation Code"
+authors:
+  - family-names: Hoffmann
+    given-names: Richard
+    affiliation: California Institute of Technology
+    email: rhoffman@caltech.edu
+version: 1.0.0
+date-released: "2026-07-26"
+license: MIT
+repository-code: "https://github.com/YOUR_USERNAME/YOUR_REPO"
+abstract: >
+  Simulation code for a partially observable multi-agent reinforcement
+  learning reading of Choderlos de Laclos's Dangerous Liaisons, modeling
+  the Vicomte de Valmont and the Marquise de Merteuil as tabular Q-learning
+  agents whose reward functions are reshaped by reciprocal love as a form
+  of reward corruption.

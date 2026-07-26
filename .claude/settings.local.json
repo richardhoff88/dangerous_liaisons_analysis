@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import numpy, matplotlib\")",
+      "Bash(python3 -m venv /tmp/liaisons_venv)",
+      "Bash(/tmp/liaisons_venv/bin/pip install *)",
+      "Bash(/tmp/liaisons_venv/bin/python run.py --outdir figures_check)"
+    ]
+  }
+}
