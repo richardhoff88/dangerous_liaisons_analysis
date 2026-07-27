@@ -4,9 +4,6 @@ A multi-agent reinforcement learning simulation of the Vicomte de Valmont
 and the Marquise de Merteuil as Q-learning agents across Letters 100–153
 of Laclos's epistolary novel.
 
-This is the companion code for "Reward Corruption in a Fictional Literary
-Multi-Agent System" (Hoffmann, 2026). See `CITATION.cff` for citation
-metadata.
 
 ## Quick start
 
